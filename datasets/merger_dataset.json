@@ -1,0 +1,734 @@
+[
+  {
+    "id": 1,
+    "type": "boundary_fragmented",
+    "question": "What is the mechanism for determining the Exchange Ratio, and under what circumstances can it be adjusted before the Effective Time?",
+    "gold_chunk_ids": [
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "id": 2,
+    "type": "boundary_fragmented",
+    "question": "How are fractional shares handled in the merger, and what valuation method is used to compensate stockholders for fractional interests?",
+    "gold_chunk_ids": [
+      18,
+      19
+    ]
+  },
+  {
+    "id": 3,
+    "type": "boundary_fragmented",
+    "question": "What conflicts or breaches are explicitly excluded from the Company's representation about the transaction not violating any Company Contracts, and what is the materiality threshold for such exclusions?",
+    "gold_chunk_ids": [
+      47,
+      48
+    ]
+  },
+  {
+    "id": 4,
+    "type": "boundary_fragmented",
+    "question": "Beyond the Exchange Act requirements, what other regulatory filings are required for the merger under non-U.S. competition and antitrust laws, and what happens if these consents cannot be obtained?",
+    "gold_chunk_ids": [
+      49,
+      50
+    ]
+  },
+  {
+    "id": 5,
+    "type": "boundary_fragmented",
+    "question": "What specific fields must be listed in the Company Disclosure Schedule for each Company Stock-Based Right?",
+    "gold_chunk_ids": [
+      54,
+      55
+    ]
+  },
+  {
+    "id": 6,
+    "type": "boundary_fragmented",
+    "question": "Describe the complete environmental representation regarding Contamination at the Facilities, including both historical and ongoing obligations related to Hazardous Substance releases.",
+    "gold_chunk_ids": [
+      150,
+      151,
+      152
+    ]
+  },
+  {
+    "id": 7,
+    "type": "boundary_fragmented",
+    "question": "What is the distinction between existing material defaults and potential future defaults under Material Contracts, and what is the Company's knowledge standard for each?",
+    "gold_chunk_ids": [
+      178,
+      179
+    ]
+  },
+  {
+    "id": 8,
+    "type": "boundary_fragmented",
+    "question": "What are the comprehensive labor and employment compliance obligations covering the Company's workforce, and what specific Legal Requirements are included in this representation?",
+    "gold_chunk_ids": [
+      184,
+      185,
+      186,
+      187,
+      188,
+      189
+    ]
+  },
+  {
+    "id": 9,
+    "type": "boundary_fragmented",
+    "question": "Under what conditions can the Company furnish nonpublic information to a third party making an Acquisition Proposal, despite the no-solicitation covenant?",
+    "gold_chunk_ids": [
+      255,
+      256,
+      257
+    ]
+  },
+  {
+    "id": 10,
+    "type": "boundary_fragmented",
+    "question": "Describe the complete post-Effective Time employee benefits framework applicable to Continuing Employees, including (i) the level of benefits to be provided, (ii) any rights of Parent or the Surviving Corporation to amend or terminate plans or employment, (iii) any exclusions regarding participation in Parent benefit plans, (iv) any limitations on third-party or employee rights created by this section, (v) the employment status of Continuing Employees, and (vi) any required actions concerning the Company’s 401(k) plan.",
+    "gold_chunk_ids": [
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  {
+    "id": 11,
+    "type": "boundary_fragmented",
+    "question": "For how long must the Surviving Corporation honor indemnification rights after the Effective Time, and what specific cap or constraint applies to its obligation to procure and maintain tail D&O insurance coverage?",
+    "gold_chunk_ids": [
+      328,
+      329,
+      330
+    ]
+  },
+  {
+    "id": 12,
+    "type": "boundary_fragmented",
+    "question": "What termination rights do both Parent and the Company have based on inaccuracies in the other party’s representations and warranties, including signing-date vs subsequent inaccuracies, and what cure period applies in each case?",
+    "gold_chunk_ids": [
+      359,
+      360,
+      361
+    ]
+  },
+  {
+    "id": 13,
+    "type": "boundary_fragmented",
+    "question": "Describe all payment obligations the Company may owe Parent upon termination, including (i) expense reimbursement requirements, (ii) the circumstances triggering the full Termination Fee, and (iii) how and when such amounts must be paid.",
+    "gold_chunk_ids": [
+      365,
+      366,
+      367
+    ]
+  },
+  {
+    "id": 14,
+    "type": "boundary_fragmented",
+    "question": "Describe Parent’s capitalization as of the date hereof, including its authorized shares, issued and reserved shares of Parent Common Stock, the absence of other equity rights or commitments, and the status of subsidiary equity securities.",
+    "gold_chunk_ids": [
+      215,
+      216,
+      217,
+      218
+    ]
+  },
+  {
+    "id": 15,
+    "type": "boundary_fragmented",
+    "question": "What general filing and consent obligations apply to Parent and the Company for regulatory approvals, and what specific timing and cooperation requirements apply to HSR Act and antitrust matters?",
+    "gold_chunk_ids": [
+      289,
+      290,
+      291,
+      292
+    ]
+  },
+  {
+    "id": 16,
+    "type": "boundary_fragmented",
+    "question": "What are the interim financial statement qualifications in the Company's representation regarding SEC Report compliance?",
+    "gold_chunk_ids": [
+      76,
+      77
+    ]
+  },
+  {
+    "id": 17,
+    "type": "boundary_fragmented",
+    "question": "What internal control requirements must the Company's system of internal control over financial reporting satisfy, and what specific control objectives are required?",
+    "gold_chunk_ids": [
+      71,
+      72
+    ]
+  },
+  {
+    "id": 18,
+    "type": "boundary_fragmented",
+    "question": "What ongoing disclosure obligations exist regarding changes to the Company's internal controls over financial reporting, and what representations must be made about fraud involving personnel with internal control responsibilities?",
+    "gold_chunk_ids": [
+      73,
+      74,
+      75
+    ]
+  },
+  {
+    "id": 19,
+    "type": "boundary_fragmented",
+    "question": "What are Parent's SEC filing obligations and the definition of 'Parent SEC Reports,' and what is the scope of actions included in the term 'file' as used in Section 3.4?",
+    "gold_chunk_ids": [
+      219,
+      220,
+      221
+    ]
+  },
+  {
+    "id": 20,
+    "type": "boundary_fragmented",
+    "question": "What conditions apply to interim financial statements in the Company SEC Reports, and how does the Company Balance Sheet relate to these financial statement representations?",
+    "gold_chunk_ids": [
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "id": 21,
+    "type": "atomic",
+    "question": "What specific sections of the Internal Revenue Code govern the tax-free reorganization treatment intended for the Merger?",
+    "gold_chunk_ids": [
+      7
+    ]
+  },
+  {
+    "id": 22,
+    "type": "atomic",
+    "question": "Under Delaware law, what happens to Merger Sub's separate corporate existence upon consummation of the Merger?",
+    "gold_chunk_ids": [
+      7
+    ]
+  },
+  {
+    "id": 23,
+    "type": "atomic",
+    "question": "Whose directors and officers will serve as the directors and officers of the Surviving Corporation immediately after the Effective Time?",
+    "gold_chunk_ids": [
+      14
+    ]
+  },
+  {
+    "id": 24,
+    "type": "atomic",
+    "question": "What types of legal requirements affecting creditors' rights may limit the enforcement of this Agreement against the Company?",
+    "gold_chunk_ids": [
+      43
+    ]
+  },
+  {
+    "id": 25,
+    "type": "atomic",
+    "question": "For what period after the Effective Time must the Surviving Corporation maintain indemnification obligations for the Company's directors and officers?",
+    "gold_chunk_ids": [
+      329
+    ]
+  },
+  {
+    "id": 26,
+    "type": "atomic",
+    "question": "Which specific Code sections are expressly referenced in the definition of ‘Controlled Group Liability’?",
+    "gold_chunk_ids": [
+      117
+    ]
+  },
+  {
+    "id": 27,
+    "type": "atomic",
+    "question": "What penalty applies to nonqualified deferred compensation plans that fail to comply with Section 409A of the Code?",
+    "gold_chunk_ids": [
+      145
+    ]
+  },
+  {
+    "id": 28,
+    "type": "atomic",
+    "question": "What action does the Company Board take once it determines that a Change in Recommendation is required to satisfy its fiduciary obligations in light of an Intervening Event?",
+    "gold_chunk_ids": [
+      287
+    ]
+  },
+  {
+    "id": 29,
+    "type": "atomic",
+    "question": "What specific United States regulatory requirements must be satisfied as exceptions to the consent requirement in Section 2.2(c)?",
+    "gold_chunk_ids": [
+      49
+    ]
+  },
+  {
+    "id": 30,
+    "type": "atomic",
+    "question": "What does the Company represent about the IRS examination/closure status of its U.S. income tax returns?",
+    "gold_chunk_ids": [
+      100
+    ]
+  },
+  {
+    "id": 31,
+    "type": "atomic",
+    "question": "What does the term “United States Treasury Regulations” mean?",
+    "gold_chunk_ids": [
+      458
+    ]
+  },
+  {
+    "id": 32,
+    "type": "atomic",
+    "question": "What is the lookback period for insurance claims that must be described in Part 2.16 of the Company Disclosure Schedule?",
+    "gold_chunk_ids": [
+      183
+    ]
+  },
+  {
+    "id": 33,
+    "type": "atomic",
+    "question": "According to the agreement, what intellectual property is necessary to conduct the Company’s business?",
+    "gold_chunk_ids": [
+      85
+    ]
+  },
+  {
+    "id": 34,
+    "type": "atomic",
+    "question": "What knowledge qualifier applies to the Company's representation that no valid basis exists for claims of intellectual property infringement?",
+    "gold_chunk_ids": [
+      87
+    ]
+  },
+  {
+    "id": 35,
+    "type": "atomic",
+    "question": "Beyond being in good and safe condition and repair, what must the Company's equipment and tangible assets be sufficient for?",
+    "gold_chunk_ids": [
+      94
+    ]
+  },
+  {
+    "id": 36,
+    "type": "atomic",
+    "question": "Is Parent required to include Continuing Employees in Parent Benefit Plans?",
+    "gold_chunk_ids": [
+      324
+    ]
+  },
+  {
+    "id": 37,
+    "type": "atomic",
+    "question": "What is the effect of termination of this Agreement on the survival of specific agreement provisions?",
+    "gold_chunk_ids": [
+      363
+    ]
+  },
+  {
+    "id": 38,
+    "type": "atomic",
+    "question": "Who pays transaction expenses by default under Section 7.3?",
+    "gold_chunk_ids": [
+      364
+    ]
+  },
+  {
+    "id": 39,
+    "type": "atomic",
+    "question": "What specific action involving Organizational Documents is listed in clause (iii)?",
+    "gold_chunk_ids": [
+      232
+    ]
+  },
+  {
+    "id": 40,
+    "type": "atomic",
+    "question": "What notice must the Company provide to Parent before a Company Board meeting to consider a change in recommendation?",
+    "gold_chunk_ids": [
+      285
+    ]
+  },
+  {
+    "id": 41,
+    "type": "boundary_fragmented",
+    "question": "What happens to Merger Sub at the Effective Time under Section 1.1, what effects does Section 1.2 attribute to the Merger under the DGCL, and where and when does the Closing take place under Section 1.3?",
+    "gold_chunk_ids": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": 42,
+    "type": "boundary_fragmented",
+    "question": "What conditions must be satisfied or waived before the Closing can occur, and how does the Merger become effective through the filing of the Certificate of Merger with the Secretary of State of Delaware?",
+    "gold_chunk_ids": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": 43,
+    "type": "boundary_fragmented",
+    "question": "What happens to stockholders' rights at the Effective Time under Section 1.6, including the cessation of stockholder rights, the closing of the Company's stock transfer books, and how are certificates presented after that time treated?",
+    "gold_chunk_ids": [
+      20,
+      21
+    ]
+  },
+  {
+    "id": 44,
+    "type": "boundary_fragmented",
+    "question": "Under Section 1.7, how is the Exchange Agent selected and what must Parent make available to it, what does the letter of transmittal contain, and what is the procedure for surrendering Company Stock Certificates and Book Entry Shares in exchange for Parent Common Stock?",
+    "gold_chunk_ids": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  {
+    "id": 45,
+    "type": "boundary_fragmented",
+    "question": "What rights do holders have upon surrender of Company Stock Certificates including receipt of Parent shares and cash in lieu of fractional shares, how are lost or destroyed certificates handled, and what restrictions apply to dividends on unsurrendered shares?",
+    "gold_chunk_ids": [
+      27,
+      28,
+      29
+    ]
+  },
+  {
+    "id": 46,
+    "type": "boundary_fragmented",
+    "question": "What happens to unclaimed Exchange Fund shares after 180 days, what withholding rights do the Exchange Agent, Parent and Surviving Corporation have under applicable tax law, and what limitation of liability exists for Parent regarding shares delivered to a public official under escheat laws?",
+    "gold_chunk_ids": [
+      30,
+      31,
+      32,
+      33
+    ]
+  },
+  {
+    "id": 47,
+    "type": "boundary_fragmented",
+    "question": "How is the Merger intended to be treated for federal income tax purposes under Section 368(a) of the Code, and what further actions may Parent require officers and directors of the Surviving Corporation to take after the Effective Time to carry out the Agreement?",
+    "gold_chunk_ids": [
+      34,
+      35
+    ]
+  },
+  {
+    "id": 48,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent under Section 2.1 regarding the organization and good standing of itself and its Subsidiaries, their corporate powers and authority to carry on business, and what must the Company Disclosure Schedule list about each Subsidiary?",
+    "gold_chunk_ids": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  {
+    "id": 49,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent under Section 2.2 about its corporate power and authority to execute the Agreement, how were the transactions approved by the Company Board including the Required Stockholder Vote, and what makes the Agreement a valid and binding obligation?",
+    "gold_chunk_ids": [
+      40,
+      41,
+      42
+    ]
+  },
+  {
+    "id": 50,
+    "type": "boundary_fragmented",
+    "question": "What representations does the Company make about Company Stock-Based Rights under Section 2.3 including their authorization and exercise price, the status of shares subject to issuance as fully paid and nonassessable, and the absence of obligations to repurchase securities or equity interests in other Persons?",
+    "gold_chunk_ids": [
+      56,
+      57,
+      58,
+      59,
+      60
+    ]
+  },
+  {
+    "id": 51,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent under Section 2.4 about the timely filing of SEC Reports and the Company Disclosure Schedule listing, the compliance of SEC Reports with Securities Act and Exchange Act requirements, and the implementation of effective disclosure controls and procedures?",
+    "gold_chunk_ids": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ]
+  },
+  {
+    "id": 52,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent about its intellectual property under Section 2.8 including no infringement of third-party IP, the protection of trade secrets through confidentiality agreements, and the effect of the Contemplated Transactions on IP rights?",
+    "gold_chunk_ids": [
+      88,
+      89,
+      90
+    ]
+  },
+  {
+    "id": 53,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent under Section 2.9 about its property and assets, including good and marketable title to real property, the types of permitted Encumbrances such as tax liens and statutory obligations, and Encumbrances incurred in the ordinary course?",
+    "gold_chunk_ids": [
+      91,
+      92,
+      93
+    ]
+  },
+  {
+    "id": 54,
+    "type": "boundary_fragmented",
+    "question": "What does the Company represent under Section 2.10 about its tax compliance including the filing of all required Tax Returns, the withholding and payment of all Taxes, and the status of tax audits and examinations by Taxing Authorities?",
+    "gold_chunk_ids": [
+      95,
+      96,
+      97,
+      98,
+      99
+    ]
+  },
+  {
+    "id": 55,
+    "type": "boundary_fragmented",
+    "question": "Under Article 4, what restrictions apply to the operation of the Company's business between signing and closing, what access and investigation rights does Parent have regarding the Company's properties and records, and what notification obligations exist between the parties?",
+    "gold_chunk_ids": [
+      247,
+      248,
+      249
+    ]
+  },
+  {
+    "id": 56,
+    "type": "boundary_fragmented",
+    "question": "What are the initial no-solicitation restrictions under Section 4.4 that prohibit the Company and its representatives from soliciting, initiating, or encouraging Acquisition Proposals or participating in discussions with third parties regarding alternative transactions?",
+    "gold_chunk_ids": [
+      253,
+      254
+    ]
+  },
+  {
+    "id": 57,
+    "type": "boundary_fragmented",
+    "question": "What are the requirements for the Registration Statement and Proxy Statement under Section 4.5, including the obligation to file, the accuracy standards, and the cooperation between Parent and the Company on SEC compliance?",
+    "gold_chunk_ids": [
+      264,
+      265,
+      266
+    ]
+  },
+  {
+    "id": 58,
+    "type": "boundary_fragmented",
+    "question": "What obligations exist under Section 4.9 regarding tax matters including cooperation on tax opinions and the tax-free reorganization treatment, what must the Company do regarding director resignations under Section 4.10, and what listing requirements apply to Parent Common Stock under Section 4.11?",
+    "gold_chunk_ids": [
+      301,
+      302,
+      303,
+      304
+    ]
+  },
+  {
+    "id": 59,
+    "type": "boundary_fragmented",
+    "question": "What are the conditions precedent to the obligations of Parent and Merger Sub to complete the Merger under Article 5, including the accuracy of Company representations, compliance with covenants, and absence of Material Adverse Effect?",
+    "gold_chunk_ids": [
+      332,
+      333,
+      334
+    ]
+  },
+  {
+    "id": 60,
+    "type": "boundary_fragmented",
+    "question": "What are the conditions precedent to the Company's obligation to complete the Merger under Article 6, including the accuracy of Parent representations, regulatory approvals, and the effectiveness of the Registration Statement?",
+    "gold_chunk_ids": [
+      345,
+      346,
+      347
+    ]
+  },
+  {
+    "id": 61,
+    "type": "atomic",
+    "question": "What happens to shares of Company Common Stock held in the Company's treasury at the Effective Time?",
+    "gold_chunk_ids": [
+      15
+    ]
+  },
+  {
+    "id": 62,
+    "type": "atomic",
+    "question": "What types of liabilities or obligations are the Company and its Subsidiaries permitted to have under the no undisclosed liabilities representation?",
+    "gold_chunk_ids": [
+      80
+    ]
+  },
+  {
+    "id": 63,
+    "type": "atomic",
+    "question": "What types of events or actions since the date of the Company Balance Sheet would have required the consent of Parent under Section 4.1?",
+    "gold_chunk_ids": [
+      81
+    ]
+  },
+  {
+    "id": 64,
+    "type": "atomic",
+    "question": "What representation does Section 2.10(n) make about the Company's obligation to include income adjustments under Section 481 of the Code?",
+    "gold_chunk_ids": [
+      107
+    ]
+  },
+  {
+    "id": 65,
+    "type": "atomic",
+    "question": "What is the status of the IRS determination letter with respect to each Qualified Company Benefit Plan?",
+    "gold_chunk_ids": [
+      130
+    ]
+  },
+  {
+    "id": 66,
+    "type": "atomic",
+    "question": "According to the environmental representations, are any of the Facilities listed on the National Priorities List?",
+    "gold_chunk_ids": [
+      155
+    ]
+  },
+  {
+    "id": 67,
+    "type": "atomic",
+    "question": "How is the term 'Environmental Law' defined in the Agreement?",
+    "gold_chunk_ids": [
+      158
+    ]
+  },
+  {
+    "id": 68,
+    "type": "atomic",
+    "question": "How are 'Release' and 'Released' defined in the Agreement, and does the definition include threatened releases?",
+    "gold_chunk_ids": [
+      162
+    ]
+  },
+  {
+    "id": 69,
+    "type": "atomic",
+    "question": "What is the standard for the insurance coverage the Company represents it maintains?",
+    "gold_chunk_ids": [
+      182
+    ]
+  },
+  {
+    "id": 70,
+    "type": "atomic",
+    "question": "What is the substance of the financial advisor's opinion that the Company Board has received regarding the Merger?",
+    "gold_chunk_ids": [
+      197
+    ]
+  },
+  {
+    "id": 71,
+    "type": "atomic",
+    "question": "What was Merger Sub formed solely for, and has it carried on any business other than performing its obligations under this Agreement?",
+    "gold_chunk_ids": [
+      205
+    ]
+  },
+  {
+    "id": 72,
+    "type": "atomic",
+    "question": "What must the Company immediately do upon execution and delivery of this Agreement with respect to existing discussions relating to any Acquisition Proposal?",
+    "gold_chunk_ids": [
+      260
+    ]
+  },
+  {
+    "id": 73,
+    "type": "atomic",
+    "question": "Which party is principally responsible for and in control of the process of dealing with any Governmental Body concerning Antitrust Laws?",
+    "gold_chunk_ids": [
+      294
+    ]
+  },
+  {
+    "id": 74,
+    "type": "atomic",
+    "question": "What restrictions does Section 4.13 impose on the Company regarding the Company Rights Agreement?",
+    "gold_chunk_ids": [
+      305
+    ]
+  },
+  {
+    "id": 75,
+    "type": "atomic",
+    "question": "Which officers of the Company must provide a certificate to Parent certifying that closing conditions under Sections 5.1 and 5.2 have been satisfied?",
+    "gold_chunk_ids": [
+      337
+    ]
+  },
+  {
+    "id": 76,
+    "type": "atomic",
+    "question": "From whom must Parent receive a tax opinion as a condition precedent to the Merger, and what must the opinion confirm?",
+    "gold_chunk_ids": [
+      344
+    ]
+  },
+  {
+    "id": 77,
+    "type": "atomic",
+    "question": "Under Section 8.6, which state's laws govern this Agreement, and are conflicts of law principles applied?",
+    "gold_chunk_ids": [
+      383
+    ]
+  },
+  {
+    "id": 78,
+    "type": "atomic",
+    "question": "Do the Parties waive the right to trial by jury for disputes arising out of this Agreement?",
+    "gold_chunk_ids": [
+      387
+    ]
+  },
+  {
+    "id": 79,
+    "type": "atomic",
+    "question": "How does the Agreement define 'Knowledge' with respect to the Company?",
+    "gold_chunk_ids": [
+      435
+    ]
+  },
+  {
+    "id": 80,
+    "type": "atomic",
+    "question": "What is the definition of 'Parent Material Adverse Effect' in this Agreement?",
+    "gold_chunk_ids": [
+      444
+    ]
+  }
+]

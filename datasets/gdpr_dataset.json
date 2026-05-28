@@ -1,0 +1,751 @@
+[
+  {
+    "id": 1,
+    "type": "boundary_fragmented",
+    "question": "What are all six legal grounds that make personal data processing lawful under GDPR, including any special restrictions on the use of these grounds?",
+    "gold_chunk_ids": [
+      381,
+      382,
+      383,
+      384
+    ]
+  },
+  {
+    "id": 2,
+    "type": "boundary_fragmented",
+    "question": "What are all the foundational principles that personal data processing must comply with under GDPR, including the exceptions for research and archiving activities?",
+    "gold_chunk_ids": [
+      376,
+      377,
+      378,
+      379,
+      380
+    ]
+  },
+  {
+    "id": 3,
+    "type": "boundary_fragmented",
+    "question": "According to Article 17(1)–(2), what grounds entitle a data subject to erasure of personal data, and what notification steps must the controller take after making the data public?",
+    "gold_chunk_ids": [
+      438,
+      439,
+      440,
+      441
+    ]
+  },
+  {
+    "id": 4,
+    "type": "boundary_fragmented",
+    "question": "What is the general threshold that triggers a mandatory data protection impact assessment, what preliminary consultation must occur, and which three specific processing scenarios explicitly require this assessment?",
+    "gold_chunk_ids": [
+      509,
+      510,
+      511
+    ]
+  },
+  {
+    "id": 5,
+    "type": "boundary_fragmented",
+    "question": "What elements must the European Commission evaluate when determining whether a non-EU country provides adequate protection for data transfers?",
+    "gold_chunk_ids": [
+      574,
+      575,
+      576,
+      577
+    ]
+  },
+  {
+    "id": 6,
+    "type": "boundary_fragmented",
+    "question": "What are the transparency and purpose limitation principles, and what exemption exists for scientific research and archival work?",
+    "gold_chunk_ids": [
+      376,
+      377
+    ]
+  },
+  {
+    "id": 7,
+    "type": "boundary_fragmented",
+    "question": "What is the general storage limitation rule for personal data under GDPR, and under what specific conditions may data be retained for longer than that period?",
+    "gold_chunk_ids": [
+      378,
+      379
+    ]
+  },
+  {
+    "id": 8,
+    "type": "boundary_fragmented",
+    "question": "How does the GDPR define personal data concerning health, and what specific types of information are included as examples of such data?",
+    "gold_chunk_ids": [
+      60,
+      61
+    ]
+  },
+  {
+    "id": 9,
+    "type": "boundary_fragmented",
+    "question": "What is the maximum timeframe for responding to a data subject rights request, and under what circumstances can this deadline be extended?",
+    "gold_chunk_ids": [
+      410,
+      411
+    ]
+  },
+  {
+    "id": 10,
+    "type": "boundary_fragmented",
+    "question": "When a data subject’s request is manifestly unfounded or excessive under GDPR Article 12, what procedural obligations must the controller fulfill toward the data subject, and what actions may the controller lawfully take, including any burden of proof requirements?",
+    "gold_chunk_ids": [
+      412,
+      413
+    ]
+  },
+  {
+    "id": 11,
+    "type": "boundary_fragmented",
+    "question": "What measures may a controller take to verify a data subject’s identity, and how may transparency information be presented using standardized icons, including electronic requirements and Commission powers?",
+    "gold_chunk_ids": [
+      414,
+      415
+    ]
+  },
+  {
+    "id": 12,
+    "type": "boundary_fragmented",
+    "question": "What are the grounds for erasure based on consent and legal obligations, and how do they differ?",
+    "gold_chunk_ids": [
+      439,
+      440
+    ]
+  },
+  {
+    "id": 13,
+    "type": "boundary_fragmented",
+    "question": "According to the GDPR, what transparency obligations must accompany lawful and fair processing, what specific information must be provided to data subjects, and what limitations apply to the purposes, scope, and duration of personal data processing?",
+    "gold_chunk_ids": [
+      70,
+      71,
+      72
+    ]
+  },
+  {
+    "id": 14,
+    "type": "boundary_fragmented",
+    "question": "What obligations does a controller have when public personal data must be erased, and what are the limitations on the right to erasure?",
+    "gold_chunk_ids": [
+      441,
+      442,
+      443
+    ]
+  },
+  {
+    "id": 15,
+    "type": "boundary_fragmented",
+    "question": "Under the general rule in Article 35(1) of the GDPR, when must a controller carry out a data protection impact assessment before processing, and what advice must the controller seek during that assessment?",
+    "gold_chunk_ids": [
+      509,
+      510
+    ]
+  },
+  {
+    "id": 16,
+    "type": "boundary_fragmented",
+    "question": "What are the complete investigative and corrective powers available to supervisory authorities?",
+    "gold_chunk_ids": [
+      643,
+      644,
+      645,
+      646,
+      647
+    ]
+  },
+  {
+    "id": 17,
+    "type": "boundary_fragmented",
+    "question": "Where can a data subject file a complaint about data processing, and what information must the supervisory authority provide about the complaint?",
+    "gold_chunk_ids": [
+      732,
+      733
+    ]
+  },
+  {
+    "id": 18,
+    "type": "boundary_fragmented",
+    "question": "When must the Commission submit its evaluation reports under Article 97, and which specific chapters of the Regulation must it examine as part of those reviews?",
+    "gold_chunk_ids": [
+      792,
+      793
+    ]
+  },
+  {
+    "id": 19,
+    "type": "boundary_fragmented",
+    "question": "What are all six legal bases that make personal data processing lawful under GDPR?",
+    "gold_chunk_ids": [
+      381,
+      382,
+      383
+    ]
+  },
+  {
+    "id": 20,
+    "type": "boundary_fragmented",
+    "question": "What investigative powers do supervisory authorities have to audit and monitor data processing activities?",
+    "gold_chunk_ids": [
+      643,
+      644
+    ]
+  },
+  {
+    "id": 21,
+    "type": "atomic",
+    "question": "According to the GDPR definition of pseudonymisation, how must the additional identifying information be handled to prevent re-attribution of the data subject?",
+    "gold_chunk_ids": [
+      361
+    ]
+  },
+  {
+    "id": 22,
+    "type": "atomic",
+    "question": "How does GDPR distinguish between a data controller and a data processor in terms of their operational authority?",
+    "gold_chunk_ids": [
+      363
+    ]
+  },
+  {
+    "id": 23,
+    "type": "atomic",
+    "question": "What exception exists for public authorities receiving personal data, and how does it affect their classification under GDPR?",
+    "gold_chunk_ids": [
+      364
+    ]
+  },
+  {
+    "id": 24,
+    "type": "atomic",
+    "question": "How does GDPR define 'personal data' and what types of identifiers can make a person identifiable?",
+    "gold_chunk_ids": [
+      358
+    ]
+  },
+  {
+    "id": 25,
+    "type": "atomic",
+    "question": "How does the GDPR define ‘profiling’?",
+    "gold_chunk_ids": [
+      360
+    ]
+  },
+  {
+    "id": 26,
+    "type": "atomic",
+    "question": "How does GDPR define ‘consent’ of the data subject?",
+    "gold_chunk_ids": [
+      365
+    ]
+  },
+  {
+    "id": 27,
+    "type": "atomic",
+    "question": "What types of security incidents constitute a 'personal data breach' under GDPR?",
+    "gold_chunk_ids": [
+      366
+    ]
+  },
+  {
+    "id": 28,
+    "type": "atomic",
+    "question": "According to Article 5(1)(a), how must personal data be processed in relation to the data subject?",
+    "gold_chunk_ids": [
+      376
+    ]
+  },
+  {
+    "id": 29,
+    "type": "atomic",
+    "question": "What rights does a data subject have regarding inaccurate or incomplete personal data?",
+    "gold_chunk_ids": [
+      437
+    ]
+  },
+  {
+    "id": 30,
+    "type": "atomic",
+    "question": "What right does Article 17 grant data subjects regarding erasure of their personal data?",
+    "gold_chunk_ids": [
+      438
+    ]
+  },
+  {
+    "id": 31,
+    "type": "atomic",
+    "question": "When does a type of processing operation trigger the requirement to conduct a data protection impact assessment?",
+    "gold_chunk_ids": [
+      509
+    ]
+  },
+  {
+    "id": 32,
+    "type": "atomic",
+    "question": "What are the three specific processing scenarios that explicitly require a data protection impact assessment?",
+    "gold_chunk_ids": [
+      511
+    ]
+  },
+  {
+    "id": 33,
+    "type": "atomic",
+    "question": "Under what general condition can personal data be transferred to a third country without additional authorization?",
+    "gold_chunk_ids": [
+      574
+    ]
+  },
+  {
+    "id": 34,
+    "type": "atomic",
+    "question": "What corrective actions can supervisory authorities order controllers and processors to take?",
+    "gold_chunk_ids": [
+      644,
+      645,
+      646,
+      647
+    ]
+  },
+  {
+    "id": 35,
+    "type": "atomic",
+    "question": "According to Article 77(1), where may a data subject lodge a complaint with a supervisory authority and under what condition may they do so?",
+    "gold_chunk_ids": [
+      732
+    ]
+  },
+  {
+    "id": 36,
+    "type": "atomic",
+    "question": "What communication standard must controllers follow when providing information to data subjects?",
+    "gold_chunk_ids": [
+      409
+    ]
+  },
+  {
+    "id": 37,
+    "type": "atomic",
+    "question": "Within what maximum period must a controller respond to a request, in the absence of any extension?",
+    "gold_chunk_ids": [
+      410
+    ]
+  },
+  {
+    "id": 38,
+    "type": "atomic",
+    "question": "What actions may a controller take when a request is manifestly unfounded or excessive, including any charging option?",
+    "gold_chunk_ids": [
+      413
+    ]
+  },
+  {
+    "id": 39,
+    "type": "atomic",
+    "question": "What accountability obligation does GDPR impose on controllers regarding the processing principles?",
+    "gold_chunk_ids": [
+      380
+    ]
+  },
+  {
+    "id": 40,
+    "type": "atomic",
+    "question": "When does GDPR require special consideration for information addressed to children?",
+    "gold_chunk_ids": [
+      409
+    ]
+  },
+  {
+    "id": 41,
+    "type": "boundary_fragmented",
+    "question": "What are the conditions under which consent is considered valid under GDPR Article 7, including the controller's burden of proof, the requirements for written declarations, the right to withdraw consent and its effect on prior processing, and how freely given consent is assessed in relation to contract performance?",
+    "gold_chunk_ids": [
+      390,
+      391,
+      392
+    ]
+  },
+  {
+    "id": 42,
+    "type": "boundary_fragmented",
+    "question": "What special categories of personal data are prohibited from processing under Article 9(1), and under what first set of exceptions in Article 9(2) — including explicit consent, employment law obligations, vital interests, and not-for-profit body activities — may this prohibition be lifted?",
+    "gold_chunk_ids": [
+      395,
+      396,
+      397,
+      398
+    ]
+  },
+  {
+    "id": 43,
+    "type": "boundary_fragmented",
+    "question": "What information must a controller provide to a data subject at the time personal data are collected under Article 13, including both the mandatory disclosures in paragraph 1 such as identity, purposes, legal basis, and recipients, and the additional information in paragraph 2 such as retention period and the existence of rights to access, rectification, and erasure?",
+    "gold_chunk_ids": [
+      416,
+      417,
+      418,
+      419,
+      420
+    ]
+  },
+  {
+    "id": 44,
+    "type": "boundary_fragmented",
+    "question": "Under Article 14, what information must a controller provide when personal data have not been obtained from the data subject, within what time limits must this information be provided, and under what specific exemptions does the obligation not apply?",
+    "gold_chunk_ids": [
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431
+    ]
+  },
+  {
+    "id": 45,
+    "type": "boundary_fragmented",
+    "question": "What is the full scope of the data subject's right of access under Article 15, including all categories of information that must be provided, the right to be informed of safeguards for third-country transfers, and under what conditions may the controller charge a fee or refuse requests?",
+    "gold_chunk_ids": [
+      432,
+      433,
+      434,
+      435,
+      436
+    ]
+  },
+  {
+    "id": 46,
+    "type": "boundary_fragmented",
+    "question": "Under what four grounds may a data subject obtain restriction of processing under Article 18, what processing is still permitted when restriction applies, and what notification obligation does Article 19 impose on the controller regarding rectification, erasure, or restriction?",
+    "gold_chunk_ids": [
+      444,
+      445,
+      446,
+      447
+    ]
+  },
+  {
+    "id": 47,
+    "type": "boundary_fragmented",
+    "question": "What is the right to data portability under Article 20, including the conditions for its exercise, the right to have data transmitted directly between controllers, and what limitations apply regarding the rights of others?",
+    "gold_chunk_ids": [
+      448,
+      449
+    ]
+  },
+  {
+    "id": 48,
+    "type": "boundary_fragmented",
+    "question": "What is the data subject's right to object under Article 21 for processing based on public interest or legitimate interests, how does the right to object differ for direct marketing purposes, and what obligation exists to inform the data subject of this right at the time of first communication?",
+    "gold_chunk_ids": [
+      451,
+      452,
+      453
+    ]
+  },
+  {
+    "id": 49,
+    "type": "boundary_fragmented",
+    "question": "What right does Article 22 provide against solely automated decision-making including profiling, under what three exceptions may such decisions be made, and what safeguards must the controller implement in cases of consent-based or contract-based automated decisions?",
+    "gold_chunk_ids": [
+      455,
+      456,
+      457,
+      458
+    ]
+  },
+  {
+    "id": 50,
+    "type": "boundary_fragmented",
+    "question": "What are the controller's general obligations under Article 24 regarding risk-appropriate technical and organisational measures, and how does Article 25 require data protection by design and by default including the obligation that only personal data necessary for each specific purpose are processed?",
+    "gold_chunk_ids": [
+      464,
+      465,
+      466,
+      467,
+      468
+    ]
+  },
+  {
+    "id": 51,
+    "type": "boundary_fragmented",
+    "question": "What defines joint controllers under Article 26, what must their transparency arrangement cover regarding respective responsibilities, and what rights does the data subject retain irrespective of the terms of the arrangement?",
+    "gold_chunk_ids": [
+      469,
+      470,
+      471
+    ]
+  },
+  {
+    "id": 52,
+    "type": "boundary_fragmented",
+    "question": "What are the requirements for engaging a data processor under Article 28, including the need for sufficient guarantees, the requirement for written authorisation for sub-processors, and what specific obligations must the binding contract or legal act stipulate regarding processing instructions, confidentiality, and security measures?",
+    "gold_chunk_ids": [
+      475,
+      476,
+      477,
+      478,
+      479
+    ]
+  },
+  {
+    "id": 53,
+    "type": "boundary_fragmented",
+    "question": "What specific security measures does Article 32 require controllers and processors to implement, including pseudonymisation, encryption, and resilience, and how should the appropriate level of security be assessed in relation to processing risks?",
+    "gold_chunk_ids": [
+      496,
+      497,
+      498,
+      499
+    ]
+  },
+  {
+    "id": 54,
+    "type": "boundary_fragmented",
+    "question": "What is the procedure for notifying a personal data breach to the supervisory authority under Article 33, including the 72-hour deadline, what specific information must the notification contain, and what are the rules for phased notification?",
+    "gold_chunk_ids": [
+      500,
+      501,
+      502,
+      503
+    ]
+  },
+  {
+    "id": 55,
+    "type": "boundary_fragmented",
+    "question": "When must a personal data breach be communicated to the data subject under Article 34, what must that communication describe, and under what three specific conditions is the communication not required?",
+    "gold_chunk_ids": [
+      504,
+      505,
+      506,
+      507
+    ]
+  },
+  {
+    "id": 56,
+    "type": "boundary_fragmented",
+    "question": "Under what three circumstances must a data protection officer be designated under Article 37, and what professional qualities and expertise are required for the DPO's designation?",
+    "gold_chunk_ids": [
+      526,
+      527,
+      528,
+      529,
+      530
+    ]
+  },
+  {
+    "id": 57,
+    "type": "boundary_fragmented",
+    "question": "What is the position of the data protection officer under Article 38 regarding timely involvement, resources, independence and reporting to highest management, and what are the DPO's minimum tasks under Article 39 including informing, monitoring compliance, and advising on impact assessments?",
+    "gold_chunk_ids": [
+      531,
+      532,
+      533,
+      534,
+      535
+    ]
+  },
+  {
+    "id": 58,
+    "type": "boundary_fragmented",
+    "question": "What are the appropriate safeguards for international data transfers under Article 46 in the absence of an adequacy decision, including the distinction between safeguards requiring specific supervisory authority authorisation and those that do not?",
+    "gold_chunk_ids": [
+      585,
+      586,
+      587,
+      588,
+      589
+    ]
+  },
+  {
+    "id": 59,
+    "type": "boundary_fragmented",
+    "question": "What are the specific derogations under Article 49 that allow international data transfers when neither an adequacy decision nor appropriate safeguards exist, and under what additional conditions may a transfer be made based on the controller's compelling legitimate interests?",
+    "gold_chunk_ids": [
+      603,
+      604,
+      605,
+      606,
+      607,
+      608
+    ]
+  },
+  {
+    "id": 60,
+    "type": "boundary_fragmented",
+    "question": "What are the two tiers of maximum administrative fines under Article 83, what factors must supervisory authorities consider when deciding whether and how much to fine including nature, gravity, intentionality, and cooperation, and what specific GDPR provisions trigger the higher tier of up to 4% of annual worldwide turnover?",
+    "gold_chunk_ids": [
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759
+    ]
+  },
+  {
+    "id": 61,
+    "type": "atomic",
+    "question": "How does the GDPR define 'biometric data' and what types of characteristics does it cover?",
+    "gold_chunk_ids": [
+      367
+    ]
+  },
+  {
+    "id": 62,
+    "type": "atomic",
+    "question": "What is the minimum age at which a child's consent is lawful for information society services under the GDPR, and what happens when the child is below that age?",
+    "gold_chunk_ids": [
+      393
+    ]
+  },
+  {
+    "id": 63,
+    "type": "atomic",
+    "question": "What is the minimum age below which Member States cannot lower the child consent threshold for information society services?",
+    "gold_chunk_ids": [
+      394
+    ]
+  },
+  {
+    "id": 64,
+    "type": "atomic",
+    "question": "Under what conditions may personal data relating to criminal convictions and offences be processed according to Article 10?",
+    "gold_chunk_ids": [
+      404
+    ]
+  },
+  {
+    "id": 65,
+    "type": "atomic",
+    "question": "According to Article 11, when is a controller not obliged to maintain or acquire additional information to identify a data subject?",
+    "gold_chunk_ids": [
+      406
+    ]
+  },
+  {
+    "id": 66,
+    "type": "atomic",
+    "question": "What five factors must a controller take into account when assessing whether further processing is compatible with the original collection purpose under Article 6(4)?",
+    "gold_chunk_ids": [
+      388
+    ]
+  },
+  {
+    "id": 67,
+    "type": "atomic",
+    "question": "Under Article 9(2)(h), for what health-related purposes may special categories of personal data be processed?",
+    "gold_chunk_ids": [
+      400
+    ]
+  },
+  {
+    "id": 68,
+    "type": "atomic",
+    "question": "Who may process health-related personal data under Article 9(3), and what obligation must they be subject to?",
+    "gold_chunk_ids": [
+      403
+    ]
+  },
+  {
+    "id": 69,
+    "type": "atomic",
+    "question": "What are the minimum elements that a data protection impact assessment must contain under Article 35(7)?",
+    "gold_chunk_ids": [
+      514
+    ]
+  },
+  {
+    "id": 70,
+    "type": "atomic",
+    "question": "Under what condition must a controller consult the supervisory authority prior to processing according to Article 36(1)?",
+    "gold_chunk_ids": [
+      520
+    ]
+  },
+  {
+    "id": 71,
+    "type": "atomic",
+    "question": "According to Article 29, under what conditions may a processor or person acting under the controller's authority process personal data?",
+    "gold_chunk_ids": [
+      488
+    ]
+  },
+  {
+    "id": 72,
+    "type": "atomic",
+    "question": "What information must a controller's record of processing activities contain under Article 30(1)?",
+    "gold_chunk_ids": [
+      489
+    ]
+  },
+  {
+    "id": 73,
+    "type": "atomic",
+    "question": "Under Article 30(5), what size threshold exempts an enterprise from maintaining records of processing activities, and what exceptions override that exemption?",
+    "gold_chunk_ids": [
+      494
+    ]
+  },
+  {
+    "id": 74,
+    "type": "atomic",
+    "question": "What obligation does Article 31 impose on controllers and processors regarding the supervisory authority?",
+    "gold_chunk_ids": [
+      495
+    ]
+  },
+  {
+    "id": 75,
+    "type": "atomic",
+    "question": "According to Article 56(1), which supervisory authority is competent to act as the lead supervisory authority for cross-border processing?",
+    "gold_chunk_ids": [
+      630
+    ]
+  },
+  {
+    "id": 76,
+    "type": "atomic",
+    "question": "What is the purpose of the consistency mechanism described in Article 63 of the GDPR?",
+    "gold_chunk_ids": [
+      680
+    ]
+  },
+  {
+    "id": 77,
+    "type": "atomic",
+    "question": "According to Article 82(1)-(2), who is liable for damage caused by processing that infringes the GDPR, and under what conditions is a processor liable?",
+    "gold_chunk_ids": [
+      749
+    ]
+  },
+  {
+    "id": 78,
+    "type": "atomic",
+    "question": "What must Member States do regarding penalties for GDPR infringements not subject to administrative fines, according to Article 84?",
+    "gold_chunk_ids": [
+      765
+    ]
+  },
+  {
+    "id": 79,
+    "type": "atomic",
+    "question": "According to Article 85(1), what two rights must Member States reconcile by law?",
+    "gold_chunk_ids": [
+      766
+    ]
+  },
+  {
+    "id": 80,
+    "type": "atomic",
+    "question": "What does Article 87 require when Member States determine specific conditions for processing a national identification number?",
+    "gold_chunk_ids": [
+      770
+    ]
+  }
+]

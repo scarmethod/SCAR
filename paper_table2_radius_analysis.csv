@@ -1,0 +1,7 @@
+Method,Recall,Chunks,Efficiency
+Baseline (Top-k),0.830,5.0,0.166
+SCAR (±1),0.928,7.8,0.118
+Window (±1),0.967,10.2,0.095
+SCAR (±2),0.949,9.2,0.103
+Window (±2),0.985,14.4,0.069
+Parent,0.968,50.2,0.019

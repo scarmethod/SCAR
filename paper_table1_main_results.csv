@@ -1,0 +1,6 @@
+Dataset,Recall (W),Recall (S),Chunks (W),Chunks (S)
+TCP,0.992,0.950,9.8,7.9
+GDPR,0.941,0.926,10.6,8.1
+Microsoft 10-K,0.992,0.923,10.7,7.5
+Merger,0.943,0.914,9.7,7.9
+Average,0.967,0.928,10.2,7.8

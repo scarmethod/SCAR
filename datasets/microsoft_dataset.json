@@ -1,0 +1,706 @@
+[
+  {
+    "id": 1,
+    "type": "boundary_fragmented",
+    "question": "What is Microsoft's philosophical approach to deploying their AI companion technology, and what principles guide their implementation methodology?",
+    "gold_chunk_ids": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": 2,
+    "type": "boundary_fragmented",
+    "question": "How many daily security signals inform Microsoft's defensive capabilities, and what revenue milestone did their security division achieve?",
+    "gold_chunk_ids": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": 3,
+    "type": "boundary_fragmented",
+    "question": "What comprehensive progress has Microsoft reported toward their 2030 sustainability targets across carbon, water, waste, and ecosystem protection?",
+    "gold_chunk_ids": [
+      52,
+      53,
+      54
+    ]
+  },
+  {
+    "id": 4,
+    "type": "boundary_fragmented",
+    "question": "What actions has Microsoft taken to advance economic investment and supplier diversity for Black and African American communities, and what measurable progress has it reported toward its 2025 leadership representation goals for both Black/African American and Hispanic/Latinx employees?",
+    "gold_chunk_ids": [
+      120,
+      121
+    ]
+  },
+  {
+    "id": 5,
+    "type": "boundary_fragmented",
+    "question": "Across Microsoft’s cloud, AI, and Enterprise Mobility & Security offerings, who are the primary competitors and what competitive advantages does Azure highlight?",
+    "gold_chunk_ids": [
+      166,
+      167,
+      168
+    ]
+  },
+  {
+    "id": 6,
+    "type": "boundary_fragmented",
+    "question": "What infrastructure challenges does Microsoft face in expanding datacenter capacity for AI services, and what supply chain constraints could impact their device manufacturing capabilities?",
+    "gold_chunk_ids": [
+      241,
+      242
+    ]
+  },
+  {
+    "id": 7,
+    "type": "boundary_fragmented",
+    "question": "What is the history of Microsoft's IRS audit settlements from 2004-2017, and what are the primary unresolved tax issues as of June 30, 2023?",
+    "gold_chunk_ids": [
+      300,
+      301,
+      302
+    ]
+  },
+  {
+    "id": 8,
+    "type": "boundary_fragmented",
+    "question": "What pricing methodology does Microsoft use for Level 1 financial instruments, and when do they resort to alternative valuation approaches?",
+    "gold_chunk_ids": [
+      311,
+      312
+    ]
+  },
+  {
+    "id": 9,
+    "type": "boundary_fragmented",
+    "question": "Which securities does Microsoft classify as Level 2 investments, how are Level 3 investments valued, and who typically provides the pricing for these investments when quoted prices are unavailable?",
+    "gold_chunk_ids": [
+      312,
+      313
+    ]
+  },
+  {
+    "id": 10,
+    "type": "boundary_fragmented",
+    "question": "Under which accounting standards are Microsoft’s consolidated financial statements prepared, how were prior periods adjusted for comparability, and which statement section references these notes?",
+    "gold_chunk_ids": [
+      380,
+      381
+    ]
+  },
+  {
+    "id": 11,
+    "type": "boundary_fragmented",
+    "question": "What accounting framework governs Microsoft's financial statements, which entities are consolidated, and what specific estimates and assumptions does management make?",
+    "gold_chunk_ids": [
+      381,
+      382,
+      383,
+      384
+    ]
+  },
+  {
+    "id": 12,
+    "type": "boundary_fragmented",
+    "question": "What does Microsoft attribute its unrealized losses on fixed-income securities to, and what were the adjusted cost basis and estimated fair value of its total debt investments as of June 30, 2023?",
+    "gold_chunk_ids": [
+      467,
+      468
+    ]
+  },
+  {
+    "id": 13,
+    "type": "boundary_fragmented",
+    "question": "How does Microsoft define the equity investments classified as ‘Other,’ and what were the carrying amounts of those cost-basis equity investments as of June 30, 2023 and 2022?",
+    "gold_chunk_ids": [
+      461,
+      462
+    ]
+  },
+  {
+    "id": 14,
+    "type": "boundary_fragmented",
+    "question": "What Tax Cuts and Jobs Act provisions affected Microsoft’s deferred tax position starting in fiscal 2023, and what federal, state, and foreign loss carryforwards—including both net operating losses and capital losses—does the company report?",
+    "gold_chunk_ids": [
+      531,
+      532,
+      533
+    ]
+  },
+  {
+    "id": 15,
+    "type": "boundary_fragmented",
+    "question": "According to management, which independent auditor audited Microsoft’s internal control over financial reporting as of June 30, 2023, and in the independent registered public accounting firm’s report to the stockholders and board, what opinion was issued and under which COSO framework was the audit conducted?",
+    "gold_chunk_ids": [
+      629,
+      630,
+      631
+    ]
+  },
+  {
+    "id": 16,
+    "type": "boundary_fragmented",
+    "question": "What criteria must matters meet to be classified as critical audit matters, and how do they relate to the audit opinion?",
+    "gold_chunk_ids": [
+      610,
+      611
+    ]
+  },
+  {
+    "id": 17,
+    "type": "boundary_fragmented",
+    "question": "How does Microsoft define and qualify its forward-looking statements, including the terminology used to identify them and the risk disclosures and cautionary language provided to readers?",
+    "gold_chunk_ids": [
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "id": 18,
+    "type": "boundary_fragmented",
+    "question": "Across Microsoft’s developer and low-code platforms, what adoption metrics and usage benefits are reported for GitHub Copilot and for AI-powered capabilities in Power Platform?",
+    "gold_chunk_ids": [
+      17,
+      18
+    ]
+  },
+  {
+    "id": 19,
+    "type": "boundary_fragmented",
+    "question": "What revenue categories are listed in Microsoft’s product and service revenue table, and which of those categories are identified as contributing to Microsoft Cloud revenue?",
+    "gold_chunk_ids": [
+      598,
+      599,
+      600
+    ]
+  },
+  {
+    "id": 20,
+    "type": "boundary_fragmented",
+    "question": "Beyond reporting adjusted pay equity, what additional compensation transparency has Microsoft provided, and what wellness support do they offer employees?",
+    "gold_chunk_ids": [
+      136,
+      137
+    ]
+  },
+  {
+    "id": 21,
+    "type": "atomic",
+    "question": "How many organizations were using Azure OpenAI Service for advanced content and code generation scenarios when it became broadly available?",
+    "gold_chunk_ids": [
+      15
+    ]
+  },
+  {
+    "id": 22,
+    "type": "atomic",
+    "question": "How does Microsoft describe the role of their four enduring commitments in organizational decision-making?",
+    "gold_chunk_ids": [
+      35
+    ]
+  },
+  {
+    "id": 23,
+    "type": "atomic",
+    "question": "How many acres of land did Microsoft protect in Belize compared to their global operational land footprint?",
+    "gold_chunk_ids": [
+      110
+    ]
+  },
+  {
+    "id": 24,
+    "type": "atomic",
+    "question": "What are the component applications included in Microsoft's Dynamics 365 cloud-based business solutions?",
+    "gold_chunk_ids": [
+      145
+    ]
+  },
+  {
+    "id": 25,
+    "type": "atomic",
+    "question": "What was the Microsoft Cloud gross margin percentage in fiscal 2023, and what factors drove the underlying trend excluding accounting estimate changes?",
+    "gold_chunk_ids": [
+      270
+    ]
+  },
+  {
+    "id": 26,
+    "type": "atomic",
+    "question": "At what organizational level and frequency does Microsoft test goodwill for impairment?",
+    "gold_chunk_ids": [
+      340
+    ]
+  },
+  {
+    "id": 27,
+    "type": "atomic",
+    "question": "Under what condition does Microsoft expense customer contract acquisition costs immediately rather than capitalizing them?",
+    "gold_chunk_ids": [
+      415
+    ]
+  },
+  {
+    "id": 28,
+    "type": "atomic",
+    "question": "To what date did Microsoft and Activision Blizzard extend their merger agreement, and what was the reason for this extension?",
+    "gold_chunk_ids": [
+      495
+    ]
+  },
+  {
+    "id": 29,
+    "type": "atomic",
+    "question": "What percentage of Microsoft's foreign income before tax was generated by their regional operating centers in Ireland and Puerto Rico in fiscal 2023?",
+    "gold_chunk_ids": [
+      525
+    ]
+  },
+  {
+    "id": 30,
+    "type": "atomic",
+    "question": "What were the fiscal 2023 revenues for each of Microsoft's three operating segments?",
+    "gold_chunk_ids": [
+      595
+    ]
+  },
+  {
+    "id": 31,
+    "type": "atomic",
+    "question": "What specific AI for Humanitarian Action capabilities is Microsoft developing with partners to address food security and health challenges?",
+    "gold_chunk_ids": [
+      50
+    ]
+  },
+  {
+    "id": 32,
+    "type": "atomic",
+    "question": "What amounts were excluded from Microsoft's share repurchase table for fiscal years 2021-2023, and what was the reason for these exclusions?",
+    "gold_chunk_ids": [
+      70
+    ]
+  },
+  {
+    "id": 33,
+    "type": "atomic",
+    "question": "What key capabilities does Azure provide to enable customers across multiple technology domains?",
+    "gold_chunk_ids": [
+      160
+    ]
+  },
+  {
+    "id": 34,
+    "type": "atomic",
+    "question": "What is a Microsoft Customer Agreement and what features does it offer to customers?",
+    "gold_chunk_ids": [
+      220
+    ]
+  },
+  {
+    "id": 35,
+    "type": "atomic",
+    "question": "What categories of expenses are included in Microsoft's general and administrative expense line item?",
+    "gold_chunk_ids": [
+      290
+    ]
+  },
+  {
+    "id": 36,
+    "type": "atomic",
+    "question": "How does Microsoft define critical accounting estimates?",
+    "gold_chunk_ids": [
+      330
+    ]
+  },
+  {
+    "id": 37,
+    "type": "atomic",
+    "question": "How does Microsoft categorize fair value measurements within its hierarchy?",
+    "gold_chunk_ids": [
+      430
+    ]
+  },
+  {
+    "id": 38,
+    "type": "atomic",
+    "question": "What was the total amount Microsoft paid to settle IRS audits for tax years 2004-2013 in fiscal year 2021?",
+    "gold_chunk_ids": [
+      540
+    ]
+  },
+  {
+    "id": 39,
+    "type": "atomic",
+    "question": "What is the total unrecognized compensation cost related to stock awards as of June 30, 2023, and over what timeframe will it be recognized?",
+    "gold_chunk_ids": [
+      580
+    ]
+  },
+  {
+    "id": 40,
+    "type": "atomic",
+    "question": "What was the weighted average grant-date fair value of stock awards granted in fiscal years 2021, 2022, and 2023?",
+    "gold_chunk_ids": [
+      580
+    ]
+  },
+  {
+    "id": 41,
+    "type": "boundary_fragmented",
+    "question": "According to Microsoft's annual report, what are the two breakthroughs defining the new era of AI, specifically how natural language serves as a universal interface and how the new reasoning engine addresses the scarcity of reasoning over digitized data?",
+    "gold_chunk_ids": [
+      8,
+      9
+    ]
+  },
+  {
+    "id": 42,
+    "type": "boundary_fragmented",
+    "question": "How is Microsoft's Azure infrastructure positioned in the AI era, including its role powering OpenAI and ChatGPT, the AI startups building on Azure, and the broader trend of cloud migrations and long-term cloud opportunity?",
+    "gold_chunk_ids": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": 43,
+    "type": "boundary_fragmented",
+    "question": "How is Microsoft deploying next-generation AI through Dynamics 365 Copilot across CRM and ERP systems to reduce manual tasks, and what revenue milestone did Dynamics surpass including the individual billion-dollar business lines?",
+    "gold_chunk_ids": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": 44,
+    "type": "boundary_fragmented",
+    "question": "How is Microsoft evolving Microsoft 365 into an AI-first platform with both established and new applications, and what role does Microsoft 365 Copilot play in combining next-generation AI with business data in the Microsoft Graph to enhance productivity?",
+    "gold_chunk_ids": [
+      22,
+      23
+    ]
+  },
+  {
+    "id": 45,
+    "type": "boundary_fragmented",
+    "question": "How is Microsoft reshaping search and web habits with the new Bing and Edge browser including the AI copilot for the web, what commercial offering does Bing Chat Enterprise provide, and what advertising partnership with Netflix validates Microsoft's ad platform?",
+    "gold_chunk_ids": [
+      27,
+      28,
+      29
+    ]
+  },
+  {
+    "id": 46,
+    "type": "boundary_fragmented",
+    "question": "How is LinkedIn using AI to create new opportunities across business functions and help members upskill, and what revenue milestone did LinkedIn surpass for the first time including how many members the platform has?",
+    "gold_chunk_ids": [
+      30,
+      31
+    ]
+  },
+  {
+    "id": 47,
+    "type": "boundary_fragmented",
+    "question": "What is Microsoft's gaming ambition regarding Xbox Game Pass as a content-driven service for playing games anywhere, and what major acquisition was closed to expand this vision including the early engagement metrics?",
+    "gold_chunk_ids": [
+      32,
+      33
+    ]
+  },
+  {
+    "id": 48,
+    "type": "boundary_fragmented",
+    "question": "How has Microsoft deepened its cybersecurity work including support for Ukraine's critical infrastructure defense, its commitment to digital safety and protecting customers from harmful content while respecting human rights, and the phased rollout of the EU Data Boundary for data sovereignty?",
+    "gold_chunk_ids": [
+      42,
+      43,
+      44
+    ]
+  },
+  {
+    "id": 49,
+    "type": "boundary_fragmented",
+    "question": "How is Microsoft using technology to address climate change, including land permanently protected exceeding its global footprint, investment in more efficient datacenters and clean energy, and the expansion of the AI for Good Lab in Africa for climate resilience?",
+    "gold_chunk_ids": [
+      55,
+      56,
+      57
+    ]
+  },
+  {
+    "id": 50,
+    "type": "boundary_fragmented",
+    "question": "In Satya Nadella's closing letter, how does he describe Microsoft's moment in AI through the example of foundation models transforming lives from elite developers to rural farmers globally, and what does he say about the company's responsibility to drive economic growth for every community?",
+    "gold_chunk_ids": [
+      62,
+      63,
+      64
+    ]
+  },
+  {
+    "id": 51,
+    "type": "boundary_fragmented",
+    "question": "What were the details of Microsoft's two consecutive share repurchase programs including the amounts authorized by the Board of Directors, the start and completion dates, and the terms of the second program?",
+    "gold_chunk_ids": [
+      66,
+      67
+    ]
+  },
+  {
+    "id": 52,
+    "type": "boundary_fragmented",
+    "question": "How does Microsoft describe the Intelligent Cloud opportunity for organizations adopting AI and digital transformation, what are the three economies of scale that benefit Microsoft's cloud datacenters, and what integration and openness advantages does the Microsoft Cloud provide?",
+    "gold_chunk_ids": [
+      91,
+      92,
+      93
+    ]
+  },
+  {
+    "id": 53,
+    "type": "boundary_fragmented",
+    "question": "What is Microsoft's future opportunity strategy for helping customers maximize their digital and cloud spend in the AI wave, and what are the specific investment areas including transforming the workplace, building cloud-based services, and tackling security?",
+    "gold_chunk_ids": [
+      105,
+      106,
+      107
+    ]
+  },
+  {
+    "id": 54,
+    "type": "boundary_fragmented",
+    "question": "What is Microsoft's approach to human capital resources including its aim to recruit world-changing talent, how many people did it employ as of June 30, 2023 broken down by U.S. versus international and operations versus other roles, and what employee listening systems does it use to gather workforce feedback?",
+    "gold_chunk_ids": [
+      126,
+      127,
+      128
+    ]
+  },
+  {
+    "id": 55,
+    "type": "boundary_fragmented",
+    "question": "How does Microsoft describe its total rewards programs including their culture-reinforcing design, why were base salary increases frozen in fiscal year 2023, and what pay equity data has Microsoft reported showing the earnings ratio between racial and ethnic minority employees and white counterparts?",
+    "gold_chunk_ids": [
+      133,
+      134,
+      135,
+      136
+    ]
+  },
+  {
+    "id": 56,
+    "type": "boundary_fragmented",
+    "question": "What does Office Commercial offer in terms of productivity products and services including its growth strategy for reaching new markets, how is its revenue affected by the shift from on-premises to Office 365, and how does Office Consumer differ in its focus on personal productivity and its revenue drivers?",
+    "gold_chunk_ids": [
+      146,
+      147,
+      148,
+      149
+    ]
+  },
+  {
+    "id": 57,
+    "type": "boundary_fragmented",
+    "question": "What is LinkedIn's mission to connect professionals and transform hiring, what are its main revenue lines including Talent Solutions, Marketing Solutions, Premium Subscriptions, and Sales Solutions, and how many members does it have globally?",
+    "gold_chunk_ids": [
+      150,
+      151,
+      152
+    ]
+  },
+  {
+    "id": 58,
+    "type": "boundary_fragmented",
+    "question": "Who are Microsoft's main competitors in the Productivity and Business Processes segment including Apple, Cisco, Meta, Google, and Slack, and how does Microsoft compete through its integrated, secure, and industry-specific productivity tools?",
+    "gold_chunk_ids": [
+      155,
+      156,
+      157
+    ]
+  },
+  {
+    "id": 59,
+    "type": "boundary_fragmented",
+    "question": "What products and services comprise Microsoft's Reinvent Productivity and Business Processes ambition, including Office 365, Dynamics 365, LinkedIn, and Microsoft Teams, and how does Microsoft Viva contribute as an employee experience platform alongside AI-powered business process automation?",
+    "gold_chunk_ids": [
+      87,
+      88,
+      89
+    ]
+  },
+  {
+    "id": 60,
+    "type": "boundary_fragmented",
+    "question": "What is Microsoft's long-term partnership with OpenAI including Azure as its exclusive cloud provider, how does Microsoft's hybrid infrastructure offer end-to-end security and compliance for commercial customers, and what capabilities did the Nuance acquisition bring in conversational AI across industries like healthcare?",
+    "gold_chunk_ids": [
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "id": 61,
+    "type": "atomic",
+    "question": "How many registered holders of record of Microsoft common stock were there on July 24, 2023, and on which stock exchange is MSFT traded?",
+    "gold_chunk_ids": [
+      65
+    ]
+  },
+  {
+    "id": 62,
+    "type": "atomic",
+    "question": "What was the total dividend per share and total dividend amount declared by Microsoft's Board of Directors in fiscal year 2022?",
+    "gold_chunk_ids": [
+      73
+    ]
+  },
+  {
+    "id": 63,
+    "type": "atomic",
+    "question": "By what percentage did Microsoft's overall emissions decline in fiscal year 2022, and what proportion of total emissions did Scope 3 represent?",
+    "gold_chunk_ids": [
+      109
+    ]
+  },
+  {
+    "id": 64,
+    "type": "atomic",
+    "question": "How many jobseekers worldwide did Microsoft help access digital skilling resources before introducing the Skills for Jobs initiative?",
+    "gold_chunk_ids": [
+      122
+    ]
+  },
+  {
+    "id": 65,
+    "type": "atomic",
+    "question": "What percentage of Microsoft employees value flexibility related to work location, work site, and work hours according to ongoing survey data?",
+    "gold_chunk_ids": [
+      138
+    ]
+  },
+  {
+    "id": 66,
+    "type": "atomic",
+    "question": "How many people managers does Microsoft have, and how many hours of compulsory training on leadership and management must they complete?",
+    "gold_chunk_ids": [
+      140
+    ]
+  },
+  {
+    "id": 67,
+    "type": "atomic",
+    "question": "What is Microsoft's Search and news advertising business designed to deliver, and which tools are key to enabling user acquisition and engagement?",
+    "gold_chunk_ids": [
+      187
+    ]
+  },
+  {
+    "id": 68,
+    "type": "atomic",
+    "question": "What is the largest component of Microsoft's OEM business, and what other products and services do OEMs sell pre-installed on devices?",
+    "gold_chunk_ids": [
+      210
+    ]
+  },
+  {
+    "id": 69,
+    "type": "atomic",
+    "question": "What does the Microsoft Cloud Solution Provider Program offer customers, and what can partners in this program do?",
+    "gold_chunk_ids": [
+      225
+    ]
+  },
+  {
+    "id": 70,
+    "type": "atomic",
+    "question": "What was the effect on operating income and net income of the change in accounting estimate for server and network equipment useful lives in fiscal year 2023?",
+    "gold_chunk_ids": [
+      250
+    ]
+  },
+  {
+    "id": 71,
+    "type": "atomic",
+    "question": "What factors drove the changes in interest and dividends income, interest expense, and net recognized gains on investments in fiscal year 2023 compared with fiscal year 2022?",
+    "gold_chunk_ids": [
+      295
+    ]
+  },
+  {
+    "id": 72,
+    "type": "atomic",
+    "question": "How does Microsoft determine standalone selling price (SSP) when it is not directly observable, and what information may influence multiple SSPs for the same product?",
+    "gold_chunk_ids": [
+      335
+    ]
+  },
+  {
+    "id": 73,
+    "type": "atomic",
+    "question": "How does Microsoft state inventories, and what costs are included in the inventory cost basis?",
+    "gold_chunk_ids": [
+      350
+    ]
+  },
+  {
+    "id": 74,
+    "type": "atomic",
+    "question": "What was Microsoft's advertising expense in fiscal years 2023, 2022, and 2021?",
+    "gold_chunk_ids": [
+      420
+    ]
+  },
+  {
+    "id": 75,
+    "type": "atomic",
+    "question": "What are the estimated useful lives for each category of Microsoft's property and equipment?",
+    "gold_chunk_ids": [
+      440
+    ]
+  },
+  {
+    "id": 76,
+    "type": "atomic",
+    "question": "What were the amounts and weighted average lives of the customer-related, technology-based, and marketing-related intangible assets acquired by Microsoft in the Nuance acquisition?",
+    "gold_chunk_ids": [
+      490
+    ]
+  },
+  {
+    "id": 77,
+    "type": "atomic",
+    "question": "What methodology does Microsoft primarily use to test goodwill for impairment, and what was the accumulated goodwill impairment as of June 30, 2023?",
+    "gold_chunk_ids": [
+      500
+    ]
+  },
+  {
+    "id": 78,
+    "type": "atomic",
+    "question": "How much revenue was allocated to remaining performance obligations as of June 30, 2023, and what percentage did Microsoft expect to recognize over the next 12 months?",
+    "gold_chunk_ids": [
+      545
+    ]
+  },
+  {
+    "id": 79,
+    "type": "atomic",
+    "question": "What were the aggregate accrued legal liabilities as of June 30, 2023, and what additional amount in adverse outcomes beyond recorded amounts was reasonably possible?",
+    "gold_chunk_ids": [
+      560
+    ]
+  },
+  {
+    "id": 80,
+    "type": "atomic",
+    "question": "How much cash did Microsoft pay for interest on its debt in fiscal years 2023, 2022, and 2021?",
+    "gold_chunk_ids": [
+      510
+    ]
+  }
+]

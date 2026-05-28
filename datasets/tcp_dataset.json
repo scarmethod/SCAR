@@ -1,0 +1,708 @@
+[
+  {
+    "id": 1,
+    "type": "boundary_fragmented",
+    "question": "Describe the complete checksum computation procedure including how padding is handled, what the pseudo-header contains for IPv4, and all its field components.",
+    "gold_chunk_ids": [
+      30,
+      31,
+      32,
+      33
+    ]
+  },
+  {
+    "id": 2,
+    "type": "boundary_fragmented",
+    "question": "Explain the complete Initial Sequence Number generation formula, what each component represents, and the critical security constraint on the pseudorandom function.",
+    "gold_chunk_ids": [
+      78,
+      79
+    ]
+  },
+  {
+    "id": 3,
+    "type": "boundary_fragmented",
+    "question": "What are all eleven TCP connection states mentioned in the state machine overview, and provide the definitions for both SYN-RECEIVED and ESTABLISHED states.",
+    "gold_chunk_ids": [
+      52,
+      53,
+      54
+    ]
+  },
+  {
+    "id": 4,
+    "type": "boundary_fragmented",
+    "question": "According to the TCP state diagram notes, what are all three special cases or omissions that aren't explicitly shown in Figure 5?",
+    "gold_chunk_ids": [
+      61,
+      62
+    ]
+  },
+  {
+    "id": 5,
+    "type": "boundary_fragmented",
+    "question": "When the TCP connection is in the CLOSED state, what conditions trigger sending a reset, how is its sequence number determined based on the ACK bit, and what happens to the connection state afterward?",
+    "gold_chunk_ids": [
+      119,
+      120
+    ]
+  },
+  {
+    "id": 6,
+    "type": "boundary_fragmented",
+    "question": "Under what conditions is a reset sent for non-synchronized states, and how is the reset's sequence number determined in each case?",
+    "gold_chunk_ids": [
+      120,
+      121
+    ]
+  },
+  {
+    "id": 7,
+    "type": "boundary_fragmented",
+    "question": "Explain how PMTUD works, how PLPMTUD improves upon it regarding ICMP dependency, and what problem arises from setting the TCP MSS Option too small in relation to Path MTU Discovery.",
+    "gold_chunk_ids": [
+      151,
+      152,
+      153
+    ]
+  },
+  {
+    "id": 8,
+    "type": "boundary_fragmented",
+    "question": "Describe the complete procedure for handling excessive retransmissions of data segments, including what happens at R1 threshold, R2 threshold, application requirements, notification timing, and minimum recommended values.",
+    "gold_chunk_ids": [
+      167,
+      168,
+      169
+    ]
+  },
+  {
+    "id": 9,
+    "type": "boundary_fragmented",
+    "question": "What is window shrinking, why is it discouraged, and what are the complete requirements for how a sender must handle negative usable windows?",
+    "gold_chunk_ids": [
+      183,
+      184
+    ]
+  },
+  {
+    "id": 10,
+    "type": "boundary_fragmented",
+    "question": "Explain Zero-Window Probing including its purpose, mandatory support, indefinite closure allowance, and when the first probe should be sent.",
+    "gold_chunk_ids": [
+      185,
+      186,
+      187
+    ]
+  },
+  {
+    "id": 11,
+    "type": "boundary_fragmented",
+    "question": "What does it mean to pass the PUSH indication to the application, is it required, and what determines whether the PUSH flag is set in different buffer-filling scenarios?",
+    "gold_chunk_ids": [
+      225,
+      226
+    ]
+  },
+  {
+    "id": 12,
+    "type": "boundary_fragmented",
+    "question": "When receiving data via RECEIVE call with urgent data present, how can a user determine if all urgent data has been delivered or if more remains?",
+    "gold_chunk_ids": [
+      226,
+      227
+    ]
+  },
+  {
+    "id": 13,
+    "type": "boundary_fragmented",
+    "question": "Describe the CLOSE command\u2019s guarantees about outstanding data transmission, requirements for continued reception, and the behavior if the closing side times out.",
+    "gold_chunk_ids": [
+      228,
+      229
+    ]
+  },
+  {
+    "id": 14,
+    "type": "boundary_fragmented",
+    "question": "In RECEIVE call event processing, compare how data is handled in ESTABLISHED state versus CLOSE-WAIT state.",
+    "gold_chunk_ids": [
+      260,
+      261,
+      262
+    ]
+  },
+  {
+    "id": 15,
+    "type": "boundary_fragmented",
+    "question": "What is the proper response when receiving a CLOSE call in FIN-WAIT-1 or FIN-WAIT-2 state, and what constraint exists on FIN emission?",
+    "gold_chunk_ids": [
+      264,
+      265
+    ]
+  },
+  {
+    "id": 16,
+    "type": "boundary_fragmented",
+    "question": "What is the complete procedure for handling incoming segments in the LISTEN state, including all three sequential checks and their specific actions?",
+    "gold_chunk_ids": [
+      271,
+      272
+    ]
+  },
+  {
+    "id": 17,
+    "type": "boundary_fragmented",
+    "question": "Explain both scenarios for detecting half-open connections as described in the RFC, including which peer discovers the problem in each case.",
+    "gold_chunk_ids": [
+      114,
+      115
+    ]
+  },
+  {
+    "id": 18,
+    "type": "boundary_fragmented",
+    "question": "Describe how window information can become temporarily based on old reports in one-way data flows, and explain the refinement to avoid this problem.",
+    "gold_chunk_ids": [
+      181,
+      182
+    ]
+  },
+  {
+    "id": 19,
+    "type": "boundary_fragmented",
+    "question": "What is the problem that arises from connection reuse with rapid open/close cycles or memory loss, and how do both TIME-WAIT state and ISN selection address this?",
+    "gold_chunk_ids": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": 20,
+    "type": "boundary_fragmented",
+    "question": "Describe the TCP ISN clock mechanism\u2019s purpose and security rationale, its increment rate and timing characteristics, its precision and reboot persistence assumptions, its wraparound cycle relative to MSL, and any recommendations for high-speed networks.",
+    "gold_chunk_ids": [
+      75,
+      76,
+      77
+    ]
+  },
+  {
+    "id": 21,
+    "type": "atomic",
+    "question": "What is the mandatory requirement regarding TCP checksum generation and validation?",
+    "gold_chunk_ids": [
+      34
+    ]
+  },
+  {
+    "id": 22,
+    "type": "atomic",
+    "question": "How many bits comprise the Window field in the TCP header, and what problem occurs if it's treated as a signed number?",
+    "gold_chunk_ids": [
+      29
+    ]
+  },
+  {
+    "id": 23,
+    "type": "atomic",
+    "question": "What is the approximate cycle duration of the 32-bit ISN clock, and how does this relate to the Maximum Segment Lifetime?",
+    "gold_chunk_ids": [
+      76
+    ]
+  },
+  {
+    "id": 24,
+    "type": "atomic",
+    "question": "What does the ESTABLISHED state represent in TCP's connection lifecycle?",
+    "gold_chunk_ids": [
+      53
+    ]
+  },
+  {
+    "id": 25,
+    "type": "atomic",
+    "question": "What distinguishes the CLOSED state from all other TCP connection states?",
+    "gold_chunk_ids": [
+      52
+    ]
+  },
+  {
+    "id": 26,
+    "type": "atomic",
+    "question": "What is the timeout duration associated with the TIME-WAIT state before transitioning to CLOSED?",
+    "gold_chunk_ids": [
+      60
+    ]
+  },
+  {
+    "id": 27,
+    "type": "atomic",
+    "question": "Which four referenced RFCs (by citation numbers) are recommended to be included in TCP implementations for PMTU discovery?",
+    "gold_chunk_ids": [
+      152
+    ]
+  },
+  {
+    "id": 28,
+    "type": "atomic",
+    "question": "What are the default IPv4 and IPv6 effective MTU values recommended by RFC 1122 for destinations not directly connected?",
+    "gold_chunk_ids": [
+      150
+    ]
+  },
+  {
+    "id": 29,
+    "type": "atomic",
+    "question": "What are the three basic mandatory congestion control algorithms that TCP endpoints must implement?",
+    "gold_chunk_ids": [
+      165
+    ]
+  },
+  {
+    "id": 30,
+    "type": "atomic",
+    "question": "What is the minimum retransmission timeout duration that R2 should correspond to for data segments?",
+    "gold_chunk_ids": [
+      169
+    ]
+  },
+  {
+    "id": 31,
+    "type": "atomic",
+    "question": "Under what condition must the sending TCP peer allow the connection to remain open when the receive window is zero?",
+    "gold_chunk_ids": [
+      186
+    ]
+  },
+  {
+    "id": 32,
+    "type": "atomic",
+    "question": "How should the interval between successive zero-window probes change over time?",
+    "gold_chunk_ids": [
+      187
+    ]
+  },
+  {
+    "id": 33,
+    "type": "atomic",
+    "question": "What constraint exists on delivering urgent and non-urgent data to the user in the same buffer?",
+    "gold_chunk_ids": [
+      227
+    ]
+  },
+  {
+    "id": 34,
+    "type": "atomic",
+    "question": "What happens if a user attempts to reopen a connection before the remote TCP peer replies to a CLOSE command?",
+    "gold_chunk_ids": [
+      230
+    ]
+  },
+  {
+    "id": 35,
+    "type": "atomic",
+    "question": "What specific information fields does the STATUS command return about a TCP connection?",
+    "gold_chunk_ids": [
+      231
+    ]
+  },
+  {
+    "id": 36,
+    "type": "atomic",
+    "question": "What actions should be taken when processing a CLOSE call in the SYN-RECEIVED state?",
+    "gold_chunk_ids": [
+      264
+    ]
+  },
+  {
+    "id": 37,
+    "type": "atomic",
+    "question": "What are all the TCP connection states in which receiving an ABORT call should result in sending a reset segment?",
+    "gold_chunk_ids": [
+      267
+    ]
+  },
+  {
+    "id": 38,
+    "type": "atomic",
+    "question": "What should happen to queued segments when an ABORT call causes a reset to be sent?",
+    "gold_chunk_ids": [
+      267
+    ]
+  },
+  {
+    "id": 39,
+    "type": "atomic",
+    "question": "Why should an incoming RST be ignored when the connection is in LISTEN state?",
+    "gold_chunk_ids": [
+      271
+    ]
+  },
+  {
+    "id": 40,
+    "type": "atomic",
+    "question": "In the three-way handshake example shown in Figure 6, what initial sequence number does TCP Peer A use, and what acknowledgment number does TCP Peer B return?",
+    "gold_chunk_ids": [
+      104
+    ]
+  },
+  {
+    "id": 41,
+    "type": "boundary_fragmented",
+    "question": "What is a Transmission Control Block (TCB), what specific send and receive sequence variables does it store, and how do these variables map onto the send sequence space diagram with its four labeled zones?",
+    "gold_chunk_ids": [
+      47,
+      48,
+      49
+    ]
+  },
+  {
+    "id": 42,
+    "type": "boundary_fragmented",
+    "question": "How does TCP's cumulative acknowledgment mechanism work for sequenced octets, what is the numbering scheme of octets within a segment, and what modulo-2^32 arithmetic comparisons must the TCP implementation perform on sequence numbers?",
+    "gold_chunk_ids": [
+      63,
+      64,
+      65
+    ]
+  },
+  {
+    "id": 43,
+    "type": "boundary_fragmented",
+    "question": "What are the two receive-window comparisons used to judge whether an incoming segment contains valid sequence numbers, what are the four cases for segment acceptability involving zero-length segments and zero receive windows, and what special processing rules apply when the receive window is zero?",
+    "gold_chunk_ids": [
+      69,
+      70,
+      71
+    ]
+  },
+  {
+    "id": 44,
+    "type": "boundary_fragmented",
+    "question": "What is the theoretical problem of sequence number confusion after a host reboot, what three reasons make this problem negligible in modern Internet practice, and what specific quiet time duration must a TCP implementation observe when recovering from memory loss?",
+    "gold_chunk_ids": [
+      84,
+      85,
+      86
+    ]
+  },
+  {
+    "id": 45,
+    "type": "boundary_fragmented",
+    "question": "What must a host do when it loses knowledge of last-transmitted sequence numbers on active connections, how does the unique binding of segment data to sequence number space work as segments drain from the internet, and what confusion arises if two distinct segments are assigned overlapping sequence numbers?",
+    "gold_chunk_ids": [
+      88,
+      89,
+      90
+    ]
+  },
+  {
+    "id": 46,
+    "type": "boundary_fragmented",
+    "question": "How does TCP's three-way handshake handle both normal and simultaneous connection initiation including old duplicate SYN disambiguation, under what conditions can data be carried in SYN segments during connection synchronization, and how should the handshake sequence diagrams be interpreted?",
+    "gold_chunk_ids": [
+      100,
+      101,
+      102
+    ]
+  },
+  {
+    "id": 47,
+    "type": "boundary_fragmented",
+    "question": "What defines a half-open TCP connection and what causes it, how does sending data on such a connection trigger a reset at the remote side, and what sequence of events occurs when a host reboots and attempts to reopen or send on a connection it believes is still open?",
+    "gold_chunk_ids": [
+      110,
+      111,
+      112
+    ]
+  },
+  {
+    "id": 48,
+    "type": "boundary_fragmented",
+    "question": "What does TCP's CLOSE operation mean in simplex terms and how can a user continue to RECEIVE after closing, how does TCP guarantee reliable delivery of all buffered data sent before CLOSE, and what are the three cases of connection termination including local close, remote FIN, and simultaneous close?",
+    "gold_chunk_ids": [
+      126,
+      127,
+      128
+    ]
+  },
+  {
+    "id": 49,
+    "type": "boundary_fragmented",
+    "question": "How does a half-closed TCP connection allow continued data flow in one direction, what happens when a host issues CLOSE while received data is still pending, and under what two specific conditions can a new SYN reopen a connection directly from TIME-WAIT state?",
+    "gold_chunk_ids": [
+      134,
+      135,
+      136
+    ]
+  },
+  {
+    "id": 50,
+    "type": "boundary_fragmented",
+    "question": "What are the requirements for sending and receiving the MSS Option in SYN segments including the default values for IPv4 and IPv6, how is the effective send MSS computed from the formula Eff.snd.MSS = min(SendMSS+20, MMS_S) - TCPhdrsize - IPoptionsize, and what does each component of this formula represent?",
+    "gold_chunk_ids": [
+      144,
+      145,
+      146
+    ]
+  },
+  {
+    "id": 51,
+    "type": "boundary_fragmented",
+    "question": "How does the Nagle algorithm decide when to buffer versus send data based on unacknowledged segments and full-sized thresholds, and what are the requirements for disabling it per-connection and its known problematic interactions with delayed acknowledgments and slow start?",
+    "gold_chunk_ids": [
+      156,
+      157
+    ]
+  },
+  {
+    "id": 52,
+    "type": "boundary_fragmented",
+    "question": "How do the three sequence tracking variables SND.NXT, RCV.NXT, and SND.UNA advance during TCP data communication, what condition holds when communication is idle and all sent data is acknowledged, and what does the difference between these variables measure?",
+    "gold_chunk_ids": [
+      159,
+      160,
+      161
+    ]
+  },
+  {
+    "id": 53,
+    "type": "boundary_fragmented",
+    "question": "Why must TCP's retransmission timeout be dynamically computed and what is the evolution of RTO algorithms from RFC 793 through Karn's algorithm to RFC 6298, and what are the rules governing IPv4 Identification field reuse for identical retransmitted packets?",
+    "gold_chunk_ids": [
+      162,
+      163
+    ]
+  },
+  {
+    "id": 54,
+    "type": "boundary_fragmented",
+    "question": "What is a TCP keep-alive probe segment and how is its sequence number set, what are all the MUST-level requirements for keep-alive configuration including per-connection toggling and the minimum two-hour default interval, and why must a TCP implementation not interpret failure to respond to any specific probe as a dead connection?",
+    "gold_chunk_ids": [
+      171,
+      172,
+      173
+    ]
+  },
+  {
+    "id": 55,
+    "type": "boundary_fragmented",
+    "question": "Why should new applications not employ TCP's urgent mechanism despite it being mandatory to implement, what is the objective of the urgent mechanism for stimulating the receiver, and how does the urgent pointer's relationship to RCV.NXT control transitions between urgent and normal mode?",
+    "gold_chunk_ids": [
+      174,
+      175,
+      176
+    ]
+  },
+  {
+    "id": 56,
+    "type": "boundary_fragmented",
+    "question": "What is the Silly Window Syndrome in TCP and what performance pattern does it cause, how do the Nagle algorithm and SWS avoidance play complementary but distinct roles in preventing small segments, and why is the sender-side SWS avoidance algorithm more difficult to implement than the receiver's?",
+    "gold_chunk_ids": [
+      188,
+      189,
+      190
+    ]
+  },
+  {
+    "id": 57,
+    "type": "boundary_fragmented",
+    "question": "What does the receiver's SWS avoidance algorithm determine about advancing the right window edge, how is the total receive buffer space RCV.BUFF related to RCV.USER and the advertised window, and how is the buffer divided into three parts shown in the receiver buffer diagram?",
+    "gold_chunk_ids": [
+      193,
+      194,
+      195
+    ]
+  },
+  {
+    "id": 58,
+    "type": "boundary_fragmented",
+    "question": "What is TCP's delayed acknowledgment mechanism and how does it improve efficiency, what are the specific timing requirements including the maximum delay and minimum acknowledgment frequency, and what behavior does RFC 5681 recommend for acknowledging out-of-order segments and segments that fill gaps?",
+    "gold_chunk_ids": [
+      198,
+      199,
+      200
+    ]
+  },
+  {
+    "id": 59,
+    "type": "boundary_fragmented",
+    "question": "How does the TCP/Lower-Level Interface work with IPv4 and IPv6 including the Diffserv field, what is the requirement for TTL configurability in TCP segments, and what limitations exist for changing Diffserv values during the course of a connection?",
+    "gold_chunk_ids": [
+      239,
+      240,
+      241
+    ]
+  },
+  {
+    "id": 60,
+    "type": "boundary_fragmented",
+    "question": "How must TCP demultiplex ICMP error messages to the correct connection, what are the specific IPv4 and ICMPv6 message types classified as soft errors versus hard errors, and how should TCP respond differently to each category including the controversy over aborting connections in synchronized states?",
+    "gold_chunk_ids": [
+      245,
+      246,
+      247
+    ]
+  },
+  {
+    "id": 61,
+    "type": "atomic",
+    "question": "What are the eight currently assigned TCP header control bits (flags), and which registry manages their assignment?",
+    "gold_chunk_ids": [
+      28
+    ]
+  },
+  {
+    "id": 62,
+    "type": "atomic",
+    "question": "What does the Urgent Pointer field in the TCP header represent, and under what condition is it interpreted?",
+    "gold_chunk_ids": [
+      35
+    ]
+  },
+  {
+    "id": 63,
+    "type": "atomic",
+    "question": "What are the two format cases for TCP options, and what does the option-length field count?",
+    "gold_chunk_ids": [
+      36
+    ]
+  },
+  {
+    "id": 64,
+    "type": "atomic",
+    "question": "What three TCP options are in the mandatory option set, and what is the requirement regarding receiving a TCP Option in any segment?",
+    "gold_chunk_ids": [
+      38
+    ]
+  },
+  {
+    "id": 65,
+    "type": "atomic",
+    "question": "How must a TCP implementation handle a TCP Option it does not implement, and what procedure is suggested for handling an illegal option length?",
+    "gold_chunk_ids": [
+      39
+    ]
+  },
+  {
+    "id": 66,
+    "type": "atomic",
+    "question": "What three commonly used TCP options are recommended for high performance but not necessary for basic interoperability?",
+    "gold_chunk_ids": [
+      45
+    ]
+  },
+  {
+    "id": 67,
+    "type": "atomic",
+    "question": "In the receive sequence space diagram, what does each of the three labeled zones represent, and which zone constitutes the receive window?",
+    "gold_chunk_ids": [
+      50
+    ]
+  },
+  {
+    "id": 68,
+    "type": "atomic",
+    "question": "What are the five current segment variables listed in Table 4 and what does each represent?",
+    "gold_chunk_ids": [
+      51
+    ]
+  },
+  {
+    "id": 69,
+    "type": "atomic",
+    "question": "In Case 2 of connection closing (receiving an unsolicited FIN from the network), what sequence of steps does the TCP endpoint follow, and what happens if the ACK for its own FIN is not received?",
+    "gold_chunk_ids": [
+      130
+    ]
+  },
+  {
+    "id": 70,
+    "type": "atomic",
+    "question": "For sequence number purposes, where is the SYN considered to occur relative to the data in a segment, and where is the FIN considered to occur?",
+    "gold_chunk_ids": [
+      72
+    ]
+  },
+  {
+    "id": 71,
+    "type": "atomic",
+    "question": "In the four-step ISN exchange, why can steps 2 and 3 be combined into a single message, and what is this combined procedure called?",
+    "gold_chunk_ids": [
+      82
+    ]
+  },
+  {
+    "id": 72,
+    "type": "atomic",
+    "question": "If a TCP endpoint is reinitialized but retains its memory of sequence numbers in use, what is the quiet time requirement?",
+    "gold_chunk_ids": [
+      87
+    ]
+  },
+  {
+    "id": 73,
+    "type": "atomic",
+    "question": "Why does the ACK segment in line 5 of Figure 6 have the same sequence number as the segment in line 4?",
+    "gold_chunk_ids": [
+      105
+    ]
+  },
+  {
+    "id": 74,
+    "type": "atomic",
+    "question": "In the old duplicate SYN recovery example (Figure 8), how does TCP Peer A detect the old duplicate and what does it send in response?",
+    "gold_chunk_ids": [
+      109
+    ]
+  },
+  {
+    "id": 75,
+    "type": "atomic",
+    "question": "When a RST is received in SYN-RECEIVED state, what determines whether the receiver returns to LISTEN or goes to CLOSED?",
+    "gold_chunk_ids": [
+      125
+    ]
+  },
+  {
+    "id": 76,
+    "type": "atomic",
+    "question": "In Case 1 of connection closing (local user initiates), what state does the TCP implementation enter after constructing a FIN, and what happens to subsequent SEND requests?",
+    "gold_chunk_ids": [
+      129
+    ]
+  },
+  {
+    "id": 77,
+    "type": "atomic",
+    "question": "What are the two ways a TCP connection may terminate, and what must the local application be informed about when the connection is closed by the remote side?",
+    "gold_chunk_ids": [
+      133
+    ]
+  },
+  {
+    "id": 78,
+    "type": "atomic",
+    "question": "When an interface has a variable effective MTU, what value should TCP implementations use to calculate the MSS Option, and why?",
+    "gold_chunk_ids": [
+      155
+    ]
+  },
+  {
+    "id": 79,
+    "type": "atomic",
+    "question": "How does RFC 2675 define the handling of an MSS value of 65,535 bytes for TCP over IPv6 Jumbograms?",
+    "gold_chunk_ids": [
+      158
+    ]
+  },
+  {
+    "id": 80,
+    "type": "atomic",
+    "question": "What is the minimum duration for which R2 must allow SYN segment retransmission when attempting to open a TCP connection?",
+    "gold_chunk_ids": [
+      170
+    ]
+  }
+]
