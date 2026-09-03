@@ -5,6 +5,11 @@ neighboring chunks based on query relevance weighed against a structural continu
 penalty, using a *relative* expansion threshold that transfers across embedding models
 without recalibration.
 
+Published at **CIKM '26** (35th ACM International Conference on Information and
+Knowledge Management), Rome, Italy, November 07–11, 2026 ·
+[doi:10.1145/3799682.3839919](https://doi.org/10.1145/3799682.3839919) ·
+[arXiv:2606.16661](https://arxiv.org/abs/2606.16661)
+
 ## Repository contents
 
 - `paper_replication.ipynb`: reproduces the main results (Table 1), the cross-method
@@ -54,4 +59,33 @@ approximately scale-invariant across embedding models.
 
 ## Citation
 
-Anonymized for review.
+If you use SCAR, the benchmark, or the annotations, please cite the CIKM '26 paper:
+
+```bibtex
+@inproceedings{langlois2026scar,
+  author    = {Langlois, Nathana\"{e}l},
+  title     = {SCAR: Semantic Continuity-Aware Retrieval for Efficient Context Expansion in RAG},
+  booktitle = {Proceedings of the 35th ACM International Conference on Information
+               and Knowledge Management (CIKM '26)},
+  year      = {2026},
+  location  = {Rome, Italy},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3799682.3839919},
+  isbn      = {979-8-4007-2539-5},
+  eprint    = {2606.16661},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR}
+}
+```
+
+ACM Reference Format:
+
+> Nathanaël Langlois. 2026. SCAR: Semantic Continuity-Aware Retrieval for Efficient
+> Context Expansion in RAG. In *Proceedings of the 35th ACM International Conference
+> on Information and Knowledge Management (CIKM '26), November 07–11, 2026, Rome,
+> Italy*. ACM, New York, NY, USA, 5 pages. https://doi.org/10.1145/3799682.3839919
+
+Preprint: <https://arxiv.org/abs/2606.16661>
+
+The paper is published Open Access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
